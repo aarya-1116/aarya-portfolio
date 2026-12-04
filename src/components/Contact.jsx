@@ -14,7 +14,7 @@ function Contact() {
         My inbox is always open.
       </p>
 
-      <a href="mailto:your-email@example.com" className="button-primary">
+      <a href="mailto:aaryamishra5100@gmail.com" className="button-primary">
         Say hello ↗
       </a>
 
@@ -22,7 +22,7 @@ function Contact() {
         <a href="https://github.com/" target="_blank" rel="noreferrer">
           GitHub ↗
         </a>
-        <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">
+        <a href="https://www.linkedin.com/in/aarya-m" target="_blank" rel="noreferrer">
           LinkedIn ↗
         </a>
       </div>

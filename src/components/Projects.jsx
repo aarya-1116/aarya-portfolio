@@ -6,28 +6,29 @@ const projects = [
     description:
       "A website for a real estate project, designed to showcase plots and make it easier for potential buyers to enquire and schedule site visits.",
     technologies: ["React", "Spring Boot", "MySQL"],
-    link: "https://zarans-frontend.vercel.app",
+    link: "https://zarans.world",
     linkText: "Visit website"
   },
+  
   {
     number: "02",
-    name: "PreServe",
-    category: "HACKATHON PROJECT",
-    description:
-      "A food-waste reduction platform focused on helping small shopkeepers manage inventory, track expiry dates, and make better use of products nearing expiry.",
-    technologies: ["Java", "Spring Boot", "MySQL"],
-    link: "https://preserve-production.up.railway.app",
-    linkText: "Visit project"
-  },
-  {
-    number: "03",
     name: "Avysure",
     category: "TOURISM PROJECT",
     description:
       "A project in the tourism domain, built as part of my journey exploring technology and practical problem-solving.",
     technologies: ["Java", "Spring Boot", "MySQL"],
-    link: "",
-    linkText: "Project details"
+    link: "https://tour-genie-2q8x.vercel.app/",
+    linkText: "Visit project"
+  },
+  {
+    number: "03",
+    name: "PreServe",
+    category: "HACKATHON PROJECT",
+    description:
+      "A food-waste reduction platform focused on helping small shopkeepers manage inventory, track expiry dates, and make better use of products nearing expiry.",
+    technologies: ["Java", "Spring Boot", "MySQL"],
+    link: "https://github.com/aarya-1116/preserve",
+    linkText: "Visit project"
   }
 ];
 

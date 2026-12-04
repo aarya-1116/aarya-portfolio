@@ -14,7 +14,7 @@ function DSA() {
             breaking complex problems into smaller ones.
           </p>
           <a
-            href="https://leetcode.com/"
+            href="https://leetcode.com/u/Aarya1611/"
             target="_blank"
             rel="noreferrer"
             className="text-link"
@@ -24,7 +24,7 @@ function DSA() {
         </div>
 
         <div className="dsa-stat">
-          <span className="stat-number">150+</span>
+          <span className="stat-number">200+</span>
           <span className="stat-label">PROBLEMS SOLVED</span>
           <p>One problem, one new way of thinking.</p>
         </div>
