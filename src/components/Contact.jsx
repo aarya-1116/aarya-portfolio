@@ -19,7 +19,7 @@ function Contact() {
       </a>
 
       <div className="social-links">
-        <a href="https://github.com/" target="_blank" rel="noreferrer">
+        <a href="https://github.com/aarya-1116" target="_blank" rel="noreferrer">
           GitHub ↗
         </a>
         <a href="https://www.linkedin.com/in/aarya-m" target="_blank" rel="noreferrer">
