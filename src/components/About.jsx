@@ -1,39 +1,80 @@
+import profileImage from "../assets/profile.jpeg";
+
 function About() {
   return (
     <section className="about section-light" id="about">
-      <div className="section-heading">
-        <p className="eyebrow">01 / A LITTLE INTRODUCTION</p>
-        <h2>More than just <span>code.</span></h2>
-      </div>
+      <div className="about-layout">
 
-      <div className="about-content">
-        <div className="about-main">
-          <p className="about-lead">
-            I'm a Computer Science student who likes turning ideas into
-            practical solutions.
-          </p>
+        {/* LEFT: PORTRAIT */}
+        <div className="about-portrait">
+          <div className="portrait-arch">
+  <img src={profileImage} alt="Portrait of Aarya" />
+  <div className="portrait-outline"></div>
+</div>
 
-          <p>
-            My interests lie in problem-solving, backend development, and
-            exploring new technologies. I enjoy understanding the logic
-            behind an application just as much as seeing it come to life.
-          </p>
+          <span className="portrait-star">✳</span>
 
-          <p>
-            Currently, I'm strengthening my foundations in Java, data
-            structures and algorithms, and modern web development while
-            building projects that solve real-world problems.
+          <p className="portrait-caption">
+            Dream. Build. Grow.
           </p>
         </div>
 
-        <div className="about-note">
-          <span className="note-number">A NOTE TO SELF</span>
-          <p>
-            Stay curious. Keep building. Never stop asking why.
+        {/* RIGHT: INTRODUCTION */}
+        <div className="about-details">
+          <p className="eyebrow">01 / ABOUT ME</p>
+
+          <h2>
+            Hi, I'm <span>Aarya.</span>
+          </h2>
+
+          <h3 className="about-subtitle">
+            A Computer Science student, developer,
+            and lifelong learner.
+          </h3>
+
+          <div className="about-divider"></div>
+
+          <p className="about-text">
+            I'm interested in building meaningful software,
+            solving real-world problems, and exploring how
+            technology can turn ideas into practical solutions.
+            I enjoy understanding how things work and finding
+            better ways to approach challenges.
           </p>
-          <span className="note-decoration">✳</span>
+
+          <p className="about-text">
+            Currently, I'm strengthening my foundations in
+            Java, data structures and algorithms, and software
+            development while exploring new areas like
+            Machine Learning.
+          </p>
+
+          {/* PERSONAL HIGHLIGHTS */}
+          <div className="about-highlights">
+            <div className="about-highlight">
+              <span className="highlight-icon">⌘</span>
+              <span>Build<br />Projects</span>
+            </div>
+
+            <div className="about-highlight">
+              <span className="highlight-icon">✳</span>
+              <span>Solve<br />Problems</span>
+            </div>
+
+            <div className="about-highlight">
+              <span className="highlight-icon">↗</span>
+              <span>Keep<br />Learning</span>
+            </div>
+          </div>
+
+          <a href="#contact" className="about-contact">
+            Get in Touch ↗
+          </a>
         </div>
+
       </div>
+
+      <span className="about-decoration">✳</span>
     </section>
   );
 }
