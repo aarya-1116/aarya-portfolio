@@ -57,7 +57,7 @@ function About() {
             </div>
 
             <div className="about-highlight">
-              <span className="highlight-icon">✳</span>
+              <span className="highlight-icon">✳︎</span>
               <span>Solve<br />Problems</span>
             </div>
 
