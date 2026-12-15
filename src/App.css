@@ -555,8 +555,11 @@ button {
 }
 
 .highlight-icon {
-  color: var(--terracotta);
+  color: var(--terracotta) !important;
+  -webkit-text-fill-color: var(--terracotta);
   font-size: 28px;
+  font-family: "Playfair Display", serif;
+  font-variant-emoji: text;
 }
 
 /* CONTACT BUTTON */
