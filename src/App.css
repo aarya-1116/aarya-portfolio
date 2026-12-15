@@ -657,8 +657,11 @@ button {
   }
 
   .highlight-icon {
-    font-size: 22px;
-  }
+  font-size: 22px;
+  color: var(--terracotta) !important;
+  -webkit-text-fill-color: var(--terracotta);
+  font-variant-emoji: text;
+}
 
   .about-decoration {
     font-size: 65px;
