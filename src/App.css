@@ -459,9 +459,10 @@ button {
   position: absolute;
   top: 15%;
   left: -20px;
-  color: var(--terracotta);
+  color: var(--terracotta) !important;
+  -webkit-text-fill-color: var(--terracotta);
   font-size: 38px;
-  z-index: 2;
+  z-index: 3;
 }
 
 .portrait-caption {

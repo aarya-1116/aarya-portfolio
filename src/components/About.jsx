@@ -12,7 +12,7 @@ function About() {
   <div className="portrait-outline"></div>
 </div>
 
-          <span className="portrait-star">✳</span>
+          <span className="portrait-star">✳︎</span>
 
           <p className="portrait-caption">
             Dream. Build. Grow.
