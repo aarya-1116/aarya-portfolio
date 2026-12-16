@@ -555,11 +555,26 @@ button {
 }
 
 .highlight-icon {
-  color: var(--terracotta) !important;
-  -webkit-text-fill-color: var(--terracotta);
+  color: var(--terracotta);
   font-size: 28px;
-  font-family: "Playfair Display", serif;
-  font-variant-emoji: text;
+}
+
+.highlight-star {
+  display: inline-block;
+  width: 25px;
+  height: 25px;
+  background: var(--terracotta);
+  clip-path: polygon(
+    50% 0%,
+    62% 35%,
+    100% 50%,
+    62% 65%,
+    50% 100%,
+    38% 65%,
+    0% 50%,
+    38% 35%
+  );
+  flex-shrink: 0;
 }
 
 /* CONTACT BUTTON */
@@ -658,17 +673,12 @@ button {
 
   .highlight-icon {
   font-size: 22px;
-  color: var(--terracotta) !important;
-  -webkit-text-fill-color: var(--terracotta);
-  font-variant-emoji: text;
 }
 
   .about-decoration {
     font-size: 65px;
   }
 }
-
-
 
 /* RESPONSIVE DESIGN */
 @media (max-width: 900px) {
