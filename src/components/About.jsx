@@ -74,7 +74,7 @@ function About() {
 
       </div>
 
-      <span className="about-decoration">✳</span>
+      <span className="about-decoration">✳︎</span>
     </section>
   );
 }
