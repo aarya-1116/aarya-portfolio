@@ -302,6 +302,7 @@ button {
   }
 }
 
+
 @media (max-width: 650px) {
 
   .hero {
@@ -350,99 +351,47 @@ button {
 
 .hero-decoration {
   position: absolute;
-  width: 155px;
-  height: 155px;
-  right: 7%;
-  bottom: 75px;
-  margin: 0;
+   width: 180px;
+  height: 180px;
+  right: 3%;
+  bottom: 35px;
   z-index: 1;
   opacity: 1;
+  overflow: visible;
 }
 
 .sun {
+  position: relative;
   width: 68%;
+  aspect-ratio: 1;
+  border-radius: 50%;
   background: linear-gradient(
     145deg,
-    #e2b17f 0%,
-    #bd704e 60%,
-    #914d3b 100%
+    #d8a16f,
+    #bd704e 65%,
+    #9b5743
   );
+  z-index: 1;
 }
 
 .sun-glow {
   position: absolute;
-  width: 120%;
+  width: 125%;
   aspect-ratio: 1;
   border-radius: 50%;
-  background: radial-gradient(
-    circle,
-    rgba(185, 111, 75, 0.4) 0%,
-    rgba(185, 111, 75, 0.15) 45%,
-    transparent 75%
-  );
-  filter: none;
-  opacity: 1;
+  background: #b96f4b;
+  opacity: 0.25;
+  filter: blur(30px);
+  z-index: 0;
 }
 
 .sun-line {
   position: absolute;
-  left: 0;
   top: 50%;
-  transform: translateY(-50%);
+  left: -10%;
   width: 120%;
   height: 1px;
-  background: var(--gold);
-  opacity: 0.7;
-  z-index: 2;
-}
-
-.hero-decoration p {
-  display: none;
-}/* Decorative sun */
-
-.hero-decoration {
-  position: absolute;
-  width: 155px;
-  height: 155px;
-  right: 7%;
-  bottom: 75px;
-  margin: 0;
-  z-index: 1;
-  opacity: 1;
-}
-
-.sun {
-  width: 68%;
-  background: linear-gradient(
-    145deg,
-    #e2b17f 0%,
-    #bd704e 60%,
-    #914d3b 100%
-  );
-}
-
-.sun-glow {
-  position: absolute;
-  width: 120%;
-  aspect-ratio: 1;
-  border-radius: 50%;
-  background: radial-gradient(
-    circle,
-    rgba(185, 111, 75, 0.4) 0%,
-    rgba(185, 111, 75, 0.15) 45%,
-    transparent 75%
-  );
-  filter: none;
-  opacity: 1;
-}
-
-.sun-line {
-  position: absolute;
-  left: 0;
-  top: 50%;
   transform: translateY(-50%);
-  width: 120%;
-  height: 1px;
   background: var(--gold);
   opacity: 0.7;
   z-index: 2;
@@ -463,7 +412,6 @@ button {
     font-size: 8px;
     letter-spacing: 1px;
   }
-
 }
 
 
@@ -759,10 +707,7 @@ button {
 
 /* RESPONSIVE DESIGN */
 @media (max-width: 900px) {
-  .hero-decoration {
-    right: 3%;
-    opacity: 0.35;
-  }
+ 
 
   .hero-content {
     max-width: 600px;
@@ -789,27 +734,7 @@ button {
     padding: 100px 7%;
   }
 
-  .hero-decoration {
-    width: 200px;
-    height: 200px;
-    right: -35px;
-    top: 65%;
-    opacity: 0.2;
-  }
-
-  .sun {
-    width: 160px;
-    height: 160px;
-  }
-
-  .sun-glow {
-    width: 200px;
-    height: 200px;
-  }
-
-  .sun-line {
-    width: 190px;
-  }
+  
 
   .hero-actions {
     flex-wrap: wrap;
