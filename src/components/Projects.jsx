@@ -91,17 +91,14 @@ function Projects() {
           </div>
 
           <div className="zarans-showcase">
-  <div className="zarans-sun"></div>
-
-  <img
-    src={zaransImage}
-    alt="The City Zarans website displayed across devices"
-    className="zarans-showcase-image"
-  />
-
-  <span className="zarans-sparkle">✳</span>
-</div>
-</div>
+            <div className="zarans-sun"></div>
+            <img
+            src={zaransImage}
+            alt="The City Zarans website displayed across devices"
+            className="zarans-showcase-image"/>
+            <span className="zarans-sparkle">✳︎</span>
+            </div>
+          </div>
 
         <div className="zarans-details" id="zarans-details">
           <div className="zarans-detail">
@@ -115,7 +112,7 @@ function Projects() {
           </div>
 
           <div className="zarans-detail">
-            <span className="zarans-detail-icon">✳</span>
+            <span className="zarans-detail-icon">✳︎</span>
             <h4>The Approach</h4>
             <p>
               I took the initiative to build a responsive website, shaping
@@ -146,7 +143,7 @@ function Projects() {
 
         <div className="zarans-closing">
           <span>Turning ideas into impactful digital experiences.</span>
-          <span className="zarans-closing-star">✳</span>
+          <span className="zarans-closing-star">✳︎</span>
         </div>
       </article>
 

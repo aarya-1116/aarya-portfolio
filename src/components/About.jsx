@@ -1,3 +1,4 @@
+
 import profileImage from "../assets/profile.jpeg";
 
 function About() {
@@ -7,12 +8,15 @@ function About() {
 
         {/* LEFT: PORTRAIT */}
         <div className="about-portrait">
-          <div className="portrait-arch">
-  <img src={profileImage} alt="Portrait of Aarya" />
-  <div className="portrait-outline"></div>
-</div>
+          <div className="portrait-circle"></div>
+
+          <div className="portrait-frame">
+            <img src={profileImage} alt="Portrait" />
+            <div className="portrait-outline"></div>
+          </div>
 
           <span className="portrait-star">✳︎</span>
+          <span className="portrait-botanical">❧</span>
 
           <p className="portrait-caption">
             Dream. Build. Grow.
@@ -49,7 +53,6 @@ function About() {
             Machine Learning.
           </p>
 
-          {/* PERSONAL HIGHLIGHTS */}
           <div className="about-highlights">
             <div className="about-highlight">
               <span className="highlight-icon">⌘</span>

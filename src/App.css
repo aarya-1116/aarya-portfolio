@@ -415,6 +415,7 @@ button {
 }
 
 
+
 /* =================================
    ABOUT SECTION
 ================================= */
@@ -423,85 +424,129 @@ button {
   position: relative;
   overflow: hidden;
   width: 100%;
-  padding: 110px 7%;
+  padding: 120px 7%;
   background: var(--cream);
 }
 
 .about-layout {
   display: grid;
-  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.15fr);
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
   align-items: center;
-  gap: 7%;
+  gap: 9%;
   width: 100%;
-  max-width: 1600px;
+  max-width: 1450px;
   margin: 0 auto;
 }
 
-/* PORTRAIT */
+/* =================================
+   PORTRAIT - LEFT SIDE
+================================= */
 
 .about-portrait {
   position: relative;
   width: 100%;
-  max-width: none;
-  margin: 0;
-  padding: 10px;
+  max-width: 440px;
+  margin: 0 auto;
+  padding: 15px 12px 0;
+  text-align: center;
 }
 
-.portrait-arch {
+/* Soft circle behind portrait */
+
+.portrait-circle {
+  position: absolute;
+  z-index: 0;
+  width: 85%;
+  aspect-ratio: 1;
+  top: -7%;
+  right: -5%;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #e9c4a3, #dca982);
+  opacity: 0.65;
+}
+
+/* Portrait frame */
+
+.portrait-frame {
   position: relative;
-  width: 100%;
-  aspect-ratio: 0.82;
-  overflow: hidden;
-  border-radius: 50% 50% 3px 3px / 28% 28% 3px 3px;
-  background: #dfcbbb;
   z-index: 1;
+  width: 100%;
+  aspect-ratio: 0.78;
+  padding: 6px;
+  border: 1px solid var(--terracotta);
+  border-radius: 62px 62px 28px 28px;
+  background: var(--cream);
+  overflow: visible;
 }
 
-.portrait-arch img {
+.portrait-frame img {
   display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
   object-position: center 30%;
-  transition: transform 0.7s ease;
+  border-radius: 55px 55px 22px 22px;
+  transition: transform 0.6s ease;
 }
 
-.portrait-arch:hover img {
-  transform: scale(1.04);
+.portrait-frame:hover img {
+  transform: scale(1.015);
 }
+
+/* Fine outer border */
 
 .portrait-outline {
   position: absolute;
-  inset: 0;
-  border: 1px solid var(--terracotta);
-  border-radius: 50% 50% 3px 3px / 28% 28% 3px 3px;
-  transform: translate(-10px, -10px);
+  inset: -7px;
+  border: 1px solid rgba(185, 111, 75, 0.75);
+  border-radius: 68px 68px 32px 32px;
   pointer-events: none;
-  z-index: 2;
 }
+
+/* Decorative star */
 
 .portrait-star {
   position: absolute;
-  top: 15%;
-  left: -20px;
-  color: var(--terracotta) !important;
-  -webkit-text-fill-color: var(--terracotta);
+  z-index: 2;
+  top: 7%;
+  left: -5px;
+  color: var(--terracotta);
+  font-family: "Playfair Display", serif;
   font-size: 38px;
-  z-index: 3;
+  line-height: 1;
 }
 
+/* Botanical decoration */
+
+.portrait-botanical {
+  position: absolute;
+  z-index: 2;
+  bottom: 13%;
+  left: -27px;
+  color: #ad7957;
+  font-family: "Playfair Display", serif;
+  font-size: 95px;
+  line-height: 1;
+  transform: rotate(-35deg);
+  pointer-events: none;
+}
+
+/* Caption */
+
 .portrait-caption {
-  display: block;
-  margin: 20px 0 0;
-  text-align: center;
+  position: relative;
+  z-index: 2;
+  margin: 24px 0 0;
   color: var(--terracotta);
   font-family: "Playfair Display", serif;
   font-style: italic;
   font-size: clamp(25px, 3vw, 36px);
-  transform: none;
+  text-align: center;
 }
 
-/* INTRODUCTION */
+/* =================================
+   INTRODUCTION - RIGHT SIDE
+================================= */
 
 .about-details {
   width: 100%;
@@ -509,19 +554,22 @@ button {
 }
 
 .about-details .eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 13px;
   color: var(--terracotta);
   font-size: 11px;
   letter-spacing: 2.5px;
-  margin-bottom: 22px;
+  margin-bottom: 30px;
 }
 
 .about-details h2 {
   font-family: "Playfair Display", serif;
-  font-size: clamp(52px, 5.5vw, 82px);
+  font-size: clamp(55px, 6vw, 88px);
   font-weight: 400;
   line-height: 1.1;
   color: var(--espresso);
-  margin-bottom: 22px;
+  margin-bottom: 20px;
 }
 
 .about-details h2 span {
@@ -531,12 +579,12 @@ button {
 
 .about-subtitle {
   font-family: "Playfair Display", serif;
-  font-size: clamp(21px, 2.2vw, 29px);
+  font-size: clamp(22px, 2.5vw, 32px);
   font-weight: 400;
   font-style: italic;
-  line-height: 1.45;
-  color: var(--cocoa);
-  max-width: 680px;
+  line-height: 1.4;
+  color: var(--terracotta);
+  max-width: 650px;
 }
 
 .about-divider {
@@ -550,18 +598,20 @@ button {
   color: var(--cocoa);
   font-size: 14px;
   line-height: 2;
-  margin-bottom: 22px;
-  max-width: 720px;
+  margin-bottom: 20px;
+  max-width: 650px;
 }
 
-/* HIGHLIGHTS */
+/* =================================
+   PERSONAL HIGHLIGHTS
+================================= */
 
 .about-highlights {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
   gap: 22px;
-  margin: 38px 0;
+  margin: 35px 0;
 }
 
 .about-highlight {
@@ -580,12 +630,16 @@ button {
 }
 
 .highlight-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   color: var(--terracotta);
-  font-size: 28px;
+  font-size: 27px;
+  font-family: "Playfair Display", serif;
+  flex-shrink: 0;
 }
 
 .highlight-star {
-  display: inline-block;
   width: 25px;
   height: 25px;
   background: var(--terracotta);
@@ -599,10 +653,9 @@ button {
     0% 50%,
     38% 35%
   );
-  flex-shrink: 0;
 }
 
-/* CONTACT BUTTON */
+/* Contact button */
 
 .about-contact {
   display: inline-block;
@@ -620,7 +673,7 @@ button {
   transform: translateY(-3px);
 }
 
-/* DECORATION */
+/* Background decoration */
 
 .about-decoration {
   position: absolute;
@@ -631,16 +684,22 @@ button {
   pointer-events: none;
 }
 
-/* TABLET */
+/* =================================
+   TABLET
+================================= */
 
-@media (max-width: 850px) {
+@media (max-width: 950px) {
   .about {
-    padding: 85px 6%;
+    padding: 90px 6%;
   }
 
   .about-layout {
-    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
-    gap: 40px;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    gap: 6%;
+  }
+
+  .about-portrait {
+    max-width: 370px;
   }
 
   .about-highlights {
@@ -652,7 +711,9 @@ button {
   }
 }
 
-/* MOBILE */
+/* =================================
+   MOBILE
+================================= */
 
 @media (max-width: 650px) {
   .about {
@@ -661,17 +722,52 @@ button {
 
   .about-layout {
     grid-template-columns: 1fr;
-    gap: 45px;
+    gap: 55px;
   }
 
   .about-portrait {
-    max-width: 380px;
-    margin: 0 auto;
+    width: 85%;
+    max-width: 340px;
+    padding: 12px 10px 0;
+  }
+
+  .portrait-frame {
+    aspect-ratio: 0.82;
+    border-radius: 48px 48px 22px 22px;
+  }
+
+  .portrait-frame img {
+    border-radius: 42px 42px 17px 17px;
+  }
+
+  .portrait-outline {
+    border-radius: 54px 54px 26px 26px;
+  }
+
+  .portrait-circle {
+    width: 85%;
+    top: -5%;
+    right: -5%;
+  }
+
+  .portrait-star {
+    font-size: 30px;
+    left: -8px;
+  }
+
+  .portrait-botanical {
+    font-size: 70px;
+    left: -20px;
+    bottom: 14%;
   }
 
   .portrait-caption {
-    margin-top: 18px;
+    margin-top: 20px;
     font-size: 27px;
+  }
+
+  .about-details .eyebrow {
+    margin-bottom: 20px;
   }
 
   .about-details h2 {
@@ -682,9 +778,15 @@ button {
     font-size: 22px;
   }
 
+  .about-text {
+    font-size: 13px;
+    line-height: 1.9;
+  }
+
   .about-highlights {
     justify-content: flex-start;
     gap: 12px;
+    margin: 28px 0;
   }
 
   .about-highlight {
@@ -697,8 +799,409 @@ button {
   }
 
   .highlight-icon {
-  font-size: 22px;
+    font-size: 22px;
+  }
+
+  .highlight-star {
+    width: 20px;
+    height: 20px;
+  }
+
+  .about-decoration {
+    font-size: 65px;
+  }
 }
+
+/* =================================
+   ABOUT SECTION
+================================= */
+
+.about {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  padding: 120px 7%;
+  background: var(--cream);
+}
+
+.about-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  align-items: center;
+  gap: 9%;
+  width: 100%;
+  max-width: 1450px;
+  margin: 0 auto;
+}
+
+/* =================================
+   PORTRAIT - LEFT SIDE
+================================= */
+
+.about-portrait {
+  position: relative;
+  width: 100%;
+  max-width: 440px;
+  margin: 0 auto;
+  padding: 15px 12px 0;
+  text-align: center;
+}
+
+/* Soft circle behind portrait */
+
+.portrait-circle {
+  position: absolute;
+  z-index: 0;
+  width: 85%;
+  aspect-ratio: 1;
+  top: -7%;
+  right: -5%;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #e9c4a3, #dca982);
+  opacity: 0.65;
+}
+
+/* Portrait frame */
+
+.portrait-frame {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  aspect-ratio: 0.78;
+  padding: 6px;
+  border: 1px solid var(--terracotta);
+  border-radius: 62px 62px 28px 28px;
+  background: var(--cream);
+  overflow: visible;
+}
+
+.portrait-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 30%;
+  border-radius: 55px 55px 22px 22px;
+  transition: transform 0.6s ease;
+}
+
+.portrait-frame:hover img {
+  transform: scale(1.015);
+}
+
+/* Fine outer border */
+
+.portrait-outline {
+  position: absolute;
+  inset: -7px;
+  border: 1px solid rgba(185, 111, 75, 0.75);
+  border-radius: 68px 68px 32px 32px;
+  pointer-events: none;
+}
+
+/* Decorative star */
+
+.portrait-star {
+  position: absolute;
+  z-index: 2;
+  top: 7%;
+  left: -5px;
+  color: var(--terracotta);
+  font-family: "Playfair Display", serif;
+  font-size: 38px;
+  line-height: 1;
+}
+
+/* Botanical decoration */
+
+.portrait-botanical {
+  position: absolute;
+  z-index: 2;
+  bottom: 13%;
+  left: -27px;
+  color: #ad7957;
+  font-family: "Playfair Display", serif;
+  font-size: 95px;
+  line-height: 1;
+  transform: rotate(-35deg);
+  pointer-events: none;
+}
+
+/* Caption */
+
+.portrait-caption {
+  position: relative;
+  z-index: 2;
+  margin: 24px 0 0;
+  color: var(--terracotta);
+  font-family: "Playfair Display", serif;
+  font-style: italic;
+  font-size: clamp(25px, 3vw, 36px);
+  text-align: center;
+}
+
+/* =================================
+   INTRODUCTION - RIGHT SIDE
+================================= */
+
+.about-details {
+  width: 100%;
+  min-width: 0;
+}
+
+.about-details .eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  color: var(--terracotta);
+  font-size: 11px;
+  letter-spacing: 2.5px;
+  margin-bottom: 30px;
+}
+
+.about-details h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(55px, 6vw, 88px);
+  font-weight: 400;
+  line-height: 1.1;
+  color: var(--espresso);
+  margin-bottom: 20px;
+}
+
+.about-details h2 span {
+  color: var(--terracotta);
+  font-style: italic;
+}
+
+.about-subtitle {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(22px, 2.5vw, 32px);
+  font-weight: 400;
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--terracotta);
+  max-width: 650px;
+}
+
+.about-divider {
+  width: 65px;
+  height: 2px;
+  background: var(--terracotta);
+  margin: 30px 0;
+}
+
+.about-text {
+  color: var(--cocoa);
+  font-size: 14px;
+  line-height: 2;
+  margin-bottom: 20px;
+  max-width: 650px;
+}
+
+/* =================================
+   PERSONAL HIGHLIGHTS
+================================= */
+
+.about-highlights {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 22px;
+  margin: 35px 0;
+}
+
+.about-highlight {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--espresso);
+  font-family: "Playfair Display", serif;
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+.about-highlight:not(:last-child) {
+  border-right: 1px solid var(--terracotta);
+  padding-right: 22px;
+}
+
+.highlight-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--terracotta);
+  font-size: 27px;
+  font-family: "Playfair Display", serif;
+  flex-shrink: 0;
+}
+
+.highlight-star {
+  width: 25px;
+  height: 25px;
+  background: var(--terracotta);
+  clip-path: polygon(
+    50% 0%,
+    62% 35%,
+    100% 50%,
+    62% 65%,
+    50% 100%,
+    38% 65%,
+    0% 50%,
+    38% 35%
+  );
+}
+
+/* Contact button */
+
+.about-contact {
+  display: inline-block;
+  background: var(--terracotta);
+  color: white;
+  text-decoration: none;
+  padding: 15px 27px;
+  border-radius: 35px;
+  font-size: 13px;
+  transition: 0.3s ease;
+}
+
+.about-contact:hover {
+  background: var(--espresso);
+  transform: translateY(-3px);
+}
+
+/* Background decoration */
+
+.about-decoration {
+  position: absolute;
+  right: 5%;
+  top: 8%;
+  color: rgba(185, 111, 75, 0.15);
+  font-size: 100px;
+  pointer-events: none;
+}
+
+/* =================================
+   TABLET
+================================= */
+
+@media (max-width: 950px) {
+  .about {
+    padding: 90px 6%;
+  }
+
+  .about-layout {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    gap: 6%;
+  }
+
+  .about-portrait {
+    max-width: 370px;
+  }
+
+  .about-highlights {
+    gap: 12px;
+  }
+
+  .about-highlight:not(:last-child) {
+    padding-right: 12px;
+  }
+}
+
+/* =================================
+   MOBILE
+================================= */
+
+@media (max-width: 650px) {
+  .about {
+    padding: 75px 7%;
+  }
+
+  .about-layout {
+    grid-template-columns: 1fr;
+    gap: 55px;
+  }
+
+  .about-portrait {
+    width: 85%;
+    max-width: 340px;
+    padding: 12px 10px 0;
+  }
+
+  .portrait-frame {
+    aspect-ratio: 0.82;
+    border-radius: 48px 48px 22px 22px;
+  }
+
+  .portrait-frame img {
+    border-radius: 42px 42px 17px 17px;
+  }
+
+  .portrait-outline {
+    border-radius: 54px 54px 26px 26px;
+  }
+
+  .portrait-circle {
+    width: 85%;
+    top: -5%;
+    right: -5%;
+  }
+
+  .portrait-star {
+    font-size: 30px;
+    left: -8px;
+  }
+
+  .portrait-botanical {
+    font-size: 70px;
+    left: -20px;
+    bottom: 14%;
+  }
+
+  .portrait-caption {
+    margin-top: 20px;
+    font-size: 27px;
+  }
+
+  .about-details .eyebrow {
+    margin-bottom: 20px;
+  }
+
+  .about-details h2 {
+    font-size: 49px;
+  }
+
+  .about-subtitle {
+    font-size: 22px;
+  }
+
+  .about-text {
+    font-size: 13px;
+    line-height: 1.9;
+  }
+
+  .about-highlights {
+    justify-content: flex-start;
+    gap: 12px;
+    margin: 28px 0;
+  }
+
+  .about-highlight {
+    gap: 7px;
+    font-size: 12px;
+  }
+
+  .about-highlight:not(:last-child) {
+    padding-right: 12px;
+  }
+
+  .highlight-icon {
+    font-size: 22px;
+  }
+
+  .highlight-star {
+    width: 20px;
+    height: 20px;
+  }
 
   .about-decoration {
     font-size: 65px;
